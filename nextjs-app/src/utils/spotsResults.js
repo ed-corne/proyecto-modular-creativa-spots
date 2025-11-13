@@ -1,0 +1,81 @@
+const spotsResult = [
+  {
+    id: "Imagen44",
+    descripcion: "Bosque los Colomos",
+    latitud: 20.705085298765596,
+    longitud: -103.39084799883601,
+    url: "/results/Imagen44.jpg",
+  },
+  {
+    id: "Imagen60",
+    descripcion: "Altos Arboles dentro del Bosque Colomos",
+    latitud: 20.705085298765596,
+    longitud: -103.39084799883601,
+    url: "/results/Imagen60.jpg",
+  },
+  {
+    id: "Imagen61",
+    descripcion: "Parque Agua Azul",
+    latitud: 20.659728505595762,
+    longitud: -103.34855230909017,
+    url: "/results/Imagen61.jpg",
+  },
+  {
+    id: "Imagen73",
+    descripcion: "Bosque los Colomos",
+    latitud: 20.705085298765596,
+    longitud: -103.39084799883601,
+    url: "/results/Imagen73.jpg",
+  },
+  {
+    id: "Imagen75",
+    descripcion: "Quiosco dentro del Bosque los Colomos",
+    latitud: 20.704155715826236,
+    longitud: -103.39110682567603,
+    url: "/results/Imagen75.jpg",
+  },
+  {
+    id: "Imagen102",
+    descripcion: "Jardin del Arte en la Glorieta Chapalita",
+    latitud: 20.66668122679158,
+    longitud: -103.40234908558246,
+    url: "/results/Imagen102.jpg",
+  },
+  {
+    id: "Imagen122",
+    descripcion: "Bosque los Colomos",
+    latitud: 20.705085298765596,
+    longitud: -103.39084799883601,
+    url: "/results/Imagen122.jpg",
+  },
+  {
+    id: "Imagen127",
+    descripcion: "Bosque los Colomos",
+    latitud: 20.705085298765596,
+    longitud: -103.39084799883601,
+    url: "/results/Imagen127.jpg",
+  },
+  {
+    id: "Imagen128",
+    descripcion: "Bosque los Colomos",
+    latitud: 20.705085298765596,
+    longitud: -103.39084799883601,
+    url: "/results/Imagen128.jpg",
+  },
+  {
+    id: "Imagen130",
+    descripcion: "Bosque los Colomos",
+    latitud: 20.705085298765596,
+    longitud: -103.39084799883601,
+    url: "/results/Imagen130.jpg",
+  },
+  {
+    id: "Imagen134",
+    descripcion: "Jardin Arido dentro del Bosque de los Colomos",
+    latitud: 20.709238892996765,
+    longitud: -103.39666595279022,
+    url: "/results/Imagen134.jpg",
+  },
+];
+
+export default spotsResult;

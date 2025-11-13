@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.esfera1 {
+  background: radial-gradient(
+    circle at top left,
+    #07f285,
+    #a6e7c8
+  ); /* Gradiente */
+}
+
+.esfera2 {
+  background: radial-gradient(
+    circle at top right,
+    #05dbf2,
+    #a3e3ea
+  ); /* Gradiente */
+}
+
+.esfera3 {
+  background: radial-gradient(
+    circle at bottom left,
+    #ac66f2,
+    #cfb4ea
+  ); /* Gradiente */
+}
+
+.esfera4 {
+  background: radial-gradient(
+    circle at bottom right,
+    #f76dc8,
+    #f1b3dc
+  ); /* Gradiente */
+}
+
+.gradiente {
+  background: linear-gradient(
+    to right,
+    #07f285,
+    #05dbf2,
+    #ac66f2,
+    #f76dc8
+  ); /* Gradiente */
+  filter: blur(50px); /* Ajusta el valor de desenfoque según necesites */
+}
+
+.border-gradient {
+  /* Asegura que el borde esté presente para el gradiente */
+  background-image: linear-gradient(
+    to right,
+    #07f285,
+    #05dbf2,
+    #ac66f2,
+    #f76dc8
+  );
+  background-clip: padding-box; /*Para que el gradiente no se extienda fuera del borde */
+}
+
+.gradiente-text {
+  background-image: linear-gradient(
+    to right,
+    #07f285,
+    #05dbf2,
+    #ac66f2,
+    #f76dc8
+  );
+  background-clip: text;
+  color: transparent;
+}
+
+.esfera5 {
+  width: 60px;
+  height: 60px;
+  background: radial-gradient(
+    circle at bottom right,
+    #ffcc00,
+    #d4ff00
+  ); /* Gradiente */
+}
+
+.esfera6 {
+  background: radial-gradient(
+    circle at bottom left,
+    #33ff69,
+    #faff99
+  ); /* Gradiente */
+}
+
+.esfera7 {
+  background: radial-gradient(
+    circle at bottom left,
+    #fdfef0,
+    #eaff2d
+  ); /* Gradiente */
+}
+
+.esfera8 {
+  background: radial-gradient(
+    circle at bottom left,
+    #c3d3ff,
+    #001aff
+  ); /* Gradiente */
+}
